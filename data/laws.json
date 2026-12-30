@@ -1,0 +1,925 @@
+[
+ {
+  "state": "NH",
+  "bill": "HB2",
+  "session": "2021 Regular Session",
+  "status": 4,
+  "status_date": "2021-06-28",
+  "version": "Introduced",
+  "date": "0000-00-00",
+  "words": 67474,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2319340.html"
+ },
+ {
+  "state": "NH",
+  "bill": "HB2",
+  "session": "2021 Regular Session",
+  "status": 4,
+  "status_date": "2021-06-28",
+  "version": "Amended",
+  "date": "2021-04-07",
+  "words": 78842,
+  "exact": 93.0,
+  "adjusted": 92.6,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "other members of the same race or sex any individual should feel discomfort guilt anguish or any other form of psychological distress on account of his or her race or sex or meritocracy or traits such as",
+   "other members of the same race or sex any individual should feel discomfort guilt anguish or any other form of psychological distress on account of his or her race or sex or meritocracy or traits such as"
+  ],
+  "file": "data/legiscan/texts/2380170.html"
+ },
+ {
+  "state": "NH",
+  "bill": "HB2",
+  "session": "2021 Regular Session",
+  "status": 4,
+  "status_date": "2021-06-28",
+  "version": "Amended",
+  "date": "2021-06-03",
+  "words": 93929,
+  "exact": 10.6,
+  "adjusted": 14.3,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2412298.html"
+ },
+ {
+  "state": "AR",
+  "bill": "SB627",
+  "session": "93rd General Assembly (2021 Regular)",
+  "status": 4,
+  "status_date": "2021-05-03",
+  "version": "Draft",
+  "date": "2021-04-01",
+  "words": 1751,
+  "exact": 89.4,
+  "adjusted": 88.1,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "other members of the same race or sex any individual should feel discomfort guilt anguish or any other form of psychological distress on account of his or her race or sex meritocracy or traits such as a",
+   "other members of the same race or sex any individual should feel discomfort guilt anguish or any other form of psychological distress on account of his or her race or sex or meritocracy or traits such as"
+  ],
+  "file": "data/legiscan/texts/2354653.pdf"
+ },
+ {
+  "state": "AR",
+  "bill": "SB627",
+  "session": "93rd General Assembly (2021 Regular)",
+  "status": 4,
+  "status_date": "2021-05-03",
+  "version": "Draft",
+  "date": "2021-04-21",
+  "words": 1125,
+  "exact": 79.1,
+  "adjusted": 79.1,
+  "markers": [],
+  "feeling": [
+   "other members of the same race or sex any individual should feel discomfort guilt anguish or any other form of psychological distress on account of his or her race or sex meritocracy or traits such as a"
+  ],
+  "file": "data/legiscan/texts/2378325.pdf"
+ },
+ {
+  "state": "AR",
+  "bill": "SB627",
+  "session": "93rd General Assembly (2021 Regular)",
+  "status": 4,
+  "status_date": "2021-05-03",
+  "version": "Chaptered",
+  "date": "2021-05-03",
+  "words": 1138,
+  "exact": 79.1,
+  "adjusted": 79.1,
+  "markers": [],
+  "feeling": [
+   "other members of the same race or sex any individual should feel discomfort guilt anguish or any other form of psychological distress on account of his or her race or sex meritocracy or traits such as a"
+  ],
+  "file": "data/legiscan/texts/2389687.pdf"
+ },
+ {
+  "state": "TN",
+  "bill": "SB0623",
+  "session": "112th General Assembly",
+  "status": 4,
+  "status_date": "2021-06-01",
+  "version": "Draft",
+  "date": "2021-02-09",
+  "words": 94,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2280533.pdf"
+ },
+ {
+  "state": "TN",
+  "bill": "SB0623",
+  "session": "112th General Assembly",
+  "status": 4,
+  "status_date": "2021-06-01",
+  "version": "Chaptered",
+  "date": "2021-05-28",
+  "words": 3682,
+  "exact": 20.1,
+  "adjusted": 22.5,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or another form of psychological distress solely because of the individual's race or sex a meritocracy is inherently racist or sexist or"
+  ],
+  "file": "data/legiscan/texts/2409134.pdf"
+ },
+ {
+  "state": "TN",
+  "bill": "HB0580",
+  "session": "112th General Assembly",
+  "status": 4,
+  "status_date": "2021-06-01",
+  "version": "Draft",
+  "date": "2021-02-05",
+  "words": 92,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2277022.pdf"
+ },
+ {
+  "state": "TN",
+  "bill": "HB0580",
+  "session": "112th General Assembly",
+  "status": 4,
+  "status_date": "2021-06-01",
+  "version": "Chaptered",
+  "date": "2021-05-28",
+  "words": 3682,
+  "exact": 20.1,
+  "adjusted": 22.5,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or another form of psychological distress solely because of the individual's race or sex a meritocracy is inherently racist or sexist or"
+  ],
+  "file": "data/legiscan/texts/2408921.pdf"
+ },
+ {
+  "state": "ND",
+  "bill": "HB1508",
+  "session": "67th Legislative Assembly Special Session",
+  "status": 4,
+  "status_date": "2021-11-12",
+  "version": "Introduced",
+  "date": "2021-11-08",
+  "words": 223,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2448501.pdf"
+ },
+ {
+  "state": "ND",
+  "bill": "HB1508",
+  "session": "67th Legislative Assembly Special Session",
+  "status": 4,
+  "status_date": "2021-11-12",
+  "version": "Engrossed",
+  "date": "2021-11-11",
+  "words": 237,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2449199.pdf"
+ },
+ {
+  "state": "ND",
+  "bill": "HB1508",
+  "session": "67th Legislative Assembly Special Session",
+  "status": 4,
+  "status_date": "2021-11-12",
+  "version": "Enrolled",
+  "date": "2021-11-22",
+  "words": 328,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2451168.pdf"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 3rd Special Session",
+  "status": 2,
+  "status_date": "2021-09-22",
+  "version": "Introduced",
+  "date": "2021-09-20",
+  "words": 357,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2433480.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 3rd Special Session",
+  "status": 2,
+  "status_date": "2021-09-22",
+  "version": "Comm Sub",
+  "date": "2021-09-21",
+  "words": 391,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2433667.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 3rd Special Session",
+  "status": 2,
+  "status_date": "2021-09-22",
+  "version": "Engrossed",
+  "date": "2021-09-22",
+  "words": 356,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2433799.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 2nd Special Session",
+  "status": 4,
+  "status_date": "2021-09-17",
+  "version": "Introduced",
+  "date": "2021-08-09",
+  "words": 1729,
+  "exact": 29.7,
+  "adjusted": 34.8,
+  "markers": [
+   "'members of' edit",
+   "slavery"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race or sex meritocracy or traits such as a hard"
+  ],
+  "file": "data/legiscan/texts/2427866.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 2nd Special Session",
+  "status": 4,
+  "status_date": "2021-09-17",
+  "version": "Comm Sub",
+  "date": "2021-08-10",
+  "words": 1765,
+  "exact": 29.7,
+  "adjusted": 34.8,
+  "markers": [
+   "'members of' edit",
+   "slavery"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race or sex meritocracy or traits such as a hard"
+  ],
+  "file": "data/legiscan/texts/2428138.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 2nd Special Session",
+  "status": 4,
+  "status_date": "2021-09-17",
+  "version": "Engrossed",
+  "date": "2021-08-11",
+  "words": 1753,
+  "exact": 29.7,
+  "adjusted": 34.8,
+  "markers": [
+   "'members of' edit",
+   "slavery"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race or sex meritocracy or traits such as a hard"
+  ],
+  "file": "data/legiscan/texts/2428357.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 2nd Special Session",
+  "status": 4,
+  "status_date": "2021-09-17",
+  "version": "Comm Sub",
+  "date": "2021-09-01",
+  "words": 1759,
+  "exact": 29.7,
+  "adjusted": 34.8,
+  "markers": [
+   "'members of' edit",
+   "slavery"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race or sex meritocracy or traits such as a hard"
+  ],
+  "file": "data/legiscan/texts/2431017.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 2nd Special Session",
+  "status": 4,
+  "status_date": "2021-09-17",
+  "version": "Enrolled",
+  "date": "2021-09-02",
+  "words": 2460,
+  "exact": 21.6,
+  "adjusted": 25.0,
+  "markers": [
+   "'members of' edit",
+   "slavery"
+  ],
+  "feeling": [],
+  "file": "data/legiscan/texts/2431439.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 1st Special",
+  "status": 2,
+  "status_date": "2021-07-16",
+  "version": "Introduced",
+  "date": "2021-07-09",
+  "words": 2012,
+  "exact": 38.1,
+  "adjusted": 43.0,
+  "markers": [
+   "'members of' edit",
+   "slavery"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race or sex meritocracy or traits such as a hard"
+  ],
+  "file": "data/legiscan/texts/2423654.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 1st Special",
+  "status": 2,
+  "status_date": "2021-07-16",
+  "version": "Comm Sub",
+  "date": "2021-07-15",
+  "words": 1712,
+  "exact": 29.7,
+  "adjusted": 34.8,
+  "markers": [
+   "'members of' edit",
+   "slavery"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race or sex meritocracy or traits such as a hard"
+  ],
+  "file": "data/legiscan/texts/2424893.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature 1st Special",
+  "status": 2,
+  "status_date": "2021-07-16",
+  "version": "Engrossed",
+  "date": "2021-07-16",
+  "words": 1744,
+  "exact": 29.7,
+  "adjusted": 34.8,
+  "markers": [
+   "'members of' edit",
+   "slavery"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race or sex meritocracy or traits such as a hard"
+  ],
+  "file": "data/legiscan/texts/2425091.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature Regular Session",
+  "status": 4,
+  "status_date": "2021-06-08",
+  "version": "Introduced",
+  "date": "2021-03-15",
+  "words": 4478,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2335915.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature Regular Session",
+  "status": 4,
+  "status_date": "2021-06-08",
+  "version": "Comm Sub",
+  "date": "2021-03-26",
+  "words": 6145,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2349358.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature Regular Session",
+  "status": 4,
+  "status_date": "2021-06-08",
+  "version": "Engrossed",
+  "date": "2021-03-29",
+  "words": 6587,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2350590.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature Regular Session",
+  "status": 4,
+  "status_date": "2021-06-08",
+  "version": "Comm Sub",
+  "date": "2021-05-20",
+  "words": 8944,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2400557.html"
+ },
+ {
+  "state": "TX",
+  "bill": "SB3",
+  "session": "87th Legislature Regular Session",
+  "status": 4,
+  "status_date": "2021-06-08",
+  "version": "Enrolled",
+  "date": "2021-05-31",
+  "words": 9934,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2408361.html"
+ },
+ {
+  "state": "GA",
+  "bill": "HB1084",
+  "session": "2021-2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-28",
+  "version": "Introduced",
+  "date": "2022-01-27",
+  "words": 2765,
+  "exact": 25.3,
+  "adjusted": 36.1,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "past by other individuals of the same race an individual should feel discomfort guilt anguish or any other form of psychological distress because of his or her race meritocracy or traits such as a hard work ethic"
+  ],
+  "file": "data/legiscan/texts/2494819.pdf"
+ },
+ {
+  "state": "GA",
+  "bill": "HB1084",
+  "session": "2021-2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-28",
+  "version": "Comm Sub",
+  "date": "2022-02-24",
+  "words": 3575,
+  "exact": 15.0,
+  "adjusted": 23.4,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "past by other individuals of the same race an individual should feel anguish or any other form of psychological distress because of his or her race performance based and merit based advancement policies and practices are racist"
+  ],
+  "file": "data/legiscan/texts/2528724.pdf"
+ },
+ {
+  "state": "GA",
+  "bill": "HB1084",
+  "session": "2021-2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-28",
+  "version": "Comm Sub",
+  "date": "2022-03-08",
+  "words": 3592,
+  "exact": 15.0,
+  "adjusted": 23.4,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "past by other individuals of the same race an individual should feel anguish or any other form of psychological distress because of his or her race performance based and merit based advancement policies and practices are racist"
+  ],
+  "file": "data/legiscan/texts/2542880.pdf"
+ },
+ {
+  "state": "GA",
+  "bill": "HB1084",
+  "session": "2021-2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-28",
+  "version": "Comm Sub",
+  "date": "2022-03-29",
+  "words": 3553,
+  "exact": 17.2,
+  "adjusted": 25.0,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "an individual solely by virtue of his or her race should feel anguish guilt or any other form of psychological distress performance based advancement or the recognition and appreciation of character traits such as a hard work"
+  ],
+  "file": "data/legiscan/texts/2559560.pdf"
+ },
+ {
+  "state": "GA",
+  "bill": "HB1084",
+  "session": "2021-2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-28",
+  "version": "Enrolled",
+  "date": "2022-04-06",
+  "words": 4433,
+  "exact": 17.2,
+  "adjusted": 24.2,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "an individual solely by virtue of his or her race should feel anguish guilt or any other form of psychological distress performance based advancement or the recognition and appreciation of character traits such as a hard work"
+  ],
+  "file": "data/legiscan/texts/2565991.pdf"
+ },
+ {
+  "state": "KY",
+  "bill": "SB1",
+  "session": "2022 Special Session",
+  "status": 1,
+  "status_date": "2022-08-24",
+  "version": "Introduced",
+  "date": "0000-00-00",
+  "words": 4293,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2604488.pdf"
+ },
+ {
+  "state": "KY",
+  "bill": "SB1",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Introduced",
+  "date": "0000-00-00",
+  "words": 8124,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2464519.pdf"
+ },
+ {
+  "state": "KY",
+  "bill": "SB1",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Engrossed",
+  "date": "0000-00-00",
+  "words": 8186,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2468266.pdf"
+ },
+ {
+  "state": "KY",
+  "bill": "SB1",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Enrolled",
+  "date": "0000-00-00",
+  "words": 10446,
+  "exact": 2.2,
+  "adjusted": 2.5,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2556891.pdf"
+ },
+ {
+  "state": "KY",
+  "bill": "SB1",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Chaptered",
+  "date": "0000-00-00",
+  "words": 10524,
+  "exact": 2.2,
+  "adjusted": 2.5,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2569767.pdf"
+ },
+ {
+  "state": "KY",
+  "bill": "SB1",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Chaptered",
+  "date": "0000-00-00",
+  "words": 10159,
+  "exact": 2.2,
+  "adjusted": 2.5,
+  "markers": [],
+  "feeling": [],
+  "file": "data/legiscan/texts/2589472.pdf"
+ },
+ {
+  "state": "MS",
+  "bill": "SB2113",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-14",
+  "version": "Introduced",
+  "date": "2022-01-12",
+  "words": 468,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [
+   "compel"
+  ],
+  "feeling": [],
+  "file": "data/legiscan/texts/2473757.html"
+ },
+ {
+  "state": "MS",
+  "bill": "SB2113",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-14",
+  "version": "Comm Sub",
+  "date": "2022-01-20",
+  "words": 519,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [
+   "compel"
+  ],
+  "feeling": [],
+  "file": "data/legiscan/texts/2485269.html"
+ },
+ {
+  "state": "MS",
+  "bill": "SB2113",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-14",
+  "version": "Engrossed",
+  "date": "2022-01-24",
+  "words": 524,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [
+   "compel"
+  ],
+  "feeling": [],
+  "file": "data/legiscan/texts/2489199.html"
+ },
+ {
+  "state": "MS",
+  "bill": "SB2113",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-14",
+  "version": "Enrolled",
+  "date": "2022-03-11",
+  "words": 524,
+  "exact": 0.0,
+  "adjusted": 0.0,
+  "markers": [
+   "compel"
+  ],
+  "feeling": [],
+  "file": "data/legiscan/texts/2546132.html"
+ },
+ {
+  "state": "SD",
+  "bill": "HB1012",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-28",
+  "version": "Introduced",
+  "date": "2022-01-05",
+  "words": 371,
+  "exact": 5.9,
+  "adjusted": 6.6,
+  "markers": [
+   "compel"
+  ],
+  "feeling": [
+   "inherently superior or inferior that individuals should be adversely treated or feel discomfort guilt anguish or any other form of psychological distress because of their race color religion sex ethnicity or national origin or that individuals by"
+  ],
+  "file": "data/legiscan/texts/2464760.pdf"
+ },
+ {
+  "state": "SD",
+  "bill": "HB1012",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-28",
+  "version": "Comm Sub",
+  "date": "2022-02-09",
+  "words": 615,
+  "exact": 13.9,
+  "adjusted": 20.9,
+  "markers": [
+   "'members of' edit",
+   "compel"
+  ],
+  "feeling": [
+   "race color religion sex ethnicity or national origin an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race color religion ethnicity or national origin or meritocracy or"
+  ],
+  "file": "data/legiscan/texts/2510776.pdf"
+ },
+ {
+  "state": "SD",
+  "bill": "HB1012",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-28",
+  "version": "Comm Sub",
+  "date": "2022-02-16",
+  "words": 610,
+  "exact": 13.9,
+  "adjusted": 20.9,
+  "markers": [
+   "'members of' edit",
+   "compel"
+  ],
+  "feeling": [
+   "race color religion sex ethnicity or national origin an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race color religion ethnicity or national origin or meritocracy or"
+  ],
+  "file": "data/legiscan/texts/2518757.pdf"
+ },
+ {
+  "state": "SD",
+  "bill": "HB1012",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-28",
+  "version": "Comm Sub",
+  "date": "2022-03-01",
+  "words": 602,
+  "exact": 13.9,
+  "adjusted": 20.9,
+  "markers": [
+   "'members of' edit",
+   "compel"
+  ],
+  "feeling": [
+   "race color religion sex ethnicity or national origin an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race color religion ethnicity or national origin or meritocracy or"
+  ],
+  "file": "data/legiscan/texts/2532527.pdf"
+ },
+ {
+  "state": "SD",
+  "bill": "HB1012",
+  "session": "2022 Regular Session",
+  "status": 4,
+  "status_date": "2022-03-28",
+  "version": "Enrolled",
+  "date": "2022-03-09",
+  "words": 658,
+  "exact": 13.9,
+  "adjusted": 20.9,
+  "markers": [
+   "'members of' edit",
+   "compel"
+  ],
+  "feeling": [
+   "race color religion sex ethnicity or national origin an individual should feel discomfort guilt anguish or any other form of psychological distress on account of the individual's race color religion ethnicity or national origin or meritocracy or"
+  ],
+  "file": "data/legiscan/texts/2543182.pdf"
+ },
+ {
+  "state": "TN",
+  "bill": "SB2290",
+  "session": "112th General Assembly",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Draft",
+  "date": "2022-02-01",
+  "words": 1067,
+  "exact": 42.1,
+  "adjusted": 39.3,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or another form of psychological distress solely because of the individual's race or sex a meritocracy is inherently racist or sexist or"
+  ],
+  "file": "data/legiscan/texts/2500729.pdf"
+ },
+ {
+  "state": "TN",
+  "bill": "SB2290",
+  "session": "112th General Assembly",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Chaptered",
+  "date": "2022-04-12",
+  "words": 1264,
+  "exact": 42.1,
+  "adjusted": 40.6,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or another form of psychological distress solely because of the individual's race or sex a meritocracy is inherently racist or sexist or"
+  ],
+  "file": "data/legiscan/texts/2569703.pdf"
+ },
+ {
+  "state": "TN",
+  "bill": "HB2670",
+  "session": "112th General Assembly",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Draft",
+  "date": "2022-02-02",
+  "words": 1070,
+  "exact": 42.1,
+  "adjusted": 39.3,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or another form of psychological distress solely because of the individual's race or sex a meritocracy is inherently racist or sexist or"
+  ],
+  "file": "data/legiscan/texts/2502636.pdf"
+ },
+ {
+  "state": "TN",
+  "bill": "HB2670",
+  "session": "112th General Assembly",
+  "status": 4,
+  "status_date": "2022-04-13",
+  "version": "Chaptered",
+  "date": "2022-04-12",
+  "words": 1264,
+  "exact": 42.1,
+  "adjusted": 40.6,
+  "markers": [
+   "US-racist item"
+  ],
+  "feeling": [
+   "other members of the same race or sex an individual should feel discomfort guilt anguish or another form of psychological distress solely because of the individual's race or sex a meritocracy is inherently racist or sexist or"
+  ],
+  "file": "data/legiscan/texts/2569512.pdf"
+ }
+]

@@ -1,0 +1,9 @@
+.venv/
+.env
+__pycache__/
+.DS_Store
+data/legiscan/
+data/versions/
+data/pilot/
+data/origins/raw/
+data/origins/archive/
