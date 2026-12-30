@@ -297,7 +297,21 @@ def mark(source, target):
     return runs
 
 
+def missing_inputs():
+    """Source files the build reads that are not in the repository."""
+    laws = json.loads((ROOT / "data/laws.json").read_text())
+    keys = {i["src"] for i in ITEMS} | {v for link in LINKS for _, v, _ in link[:2]} | {c[3] for c in CLAUSE}
+    missing = [f"{k}.txt (in data/origins/text/ or data/pilot/text/)" for k in sorted(keys - VERSIONS.keys() - LAW_VERSIONS.keys())
+               if not any((ROOT / d / f"{k}.txt").exists() for d in ("data/origins/text", "data/pilot/text"))]
+    missing += sorted(f for f in VERSIONS.values() if not (ROOT / f).exists())
+    if n := sum(not (ROOT / r["file"]).exists() for r in laws):
+        missing.append(f"{n} LegiScan bill texts in data/legiscan/texts/ (run pipeline/collect.py)")
+    return missing
+
+
 def main():
+    if missing := missing_inputs():
+        raise SystemExit("Missing source files (see README, 'Rebuilding the data'):\n  " + "\n  ".join(missing))
     texts = {**load("data/origins/text"), **load("data/pilot/text")}
     texts.update({k: tokens(read(ROOT / f)) for k, f in VERSIONS.items()})
     laws = json.loads((ROOT / "data/laws.json").read_text())
