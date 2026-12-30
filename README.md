@@ -64,7 +64,7 @@ cp .env.example .env          # add a LegiScan API key
 python3 -m unittest discover tests
 ```
 
-The tests cover tokenizing, normalization and the reuse measure. They also check that every passage the site attributes to the executive order appears in the order's text. They need no API key or raw source files, and they run on every push through GitHub Actions.
+The tests cover tokenizing, normalization and the reuse measure. They also check that every passage the site attributes to the executive order appears in the order's text. They need no API key or raw source files.
 
 ## Sources
 
